@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Карта посилань</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f6f7fb;
+      color: #222;
+      text-align: center;
+    }
+    .wrap {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 30px 20px 50px;
+    }
+    h1 {
+      margin: 0 0 12px;
+      color: #7a4b6a;
+      font-size: 34px;
+    }
+    p {
+      margin: 0 0 24px;
+      font-size: 18px;
+    }
+    .card {
+      background: white;
+      padding: 24px;
+      border-radius: 18px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+      display: inline-block;
+    }
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+    .note {
+      margin-top: 18px;
+      font-size: 16px;
+      color: #555;
+    }
+    .list {
+      margin-top: 22px;
+      text-align: left;
+      display: inline-block;
+      background: #fafafa;
+      padding: 16px 20px;
+      border-radius: 12px;
+      border: 1px solid #ececec;
+      font-size: 16px;
+      line-height: 1.6;
+    }
+    .author {
+      margin-top: 24px;
+      font-size: 15px;
+      color: #666;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Натисни на пристрій, щоб побачити детальну інформацію</h1>
+    <p>Карта посилань для основних частин комп'ютера</p>
+
+    <div class="card">
+      <img src="computer.png" alt="Частини комп'ютера" usemap="#computer-map" width="1000" height="560">
+
+      <map name="computer-map">
+        <area shape="rect" coords="260,80,710,310" href="https://uk.wikipedia.org/wiki/Монітор" target="_blank" alt="Монітор" title="Монітор">
+        <area shape="rect" coords="760,70,900,360" href="https://uk.wikipedia.org/wiki/Системний_блок" target="_blank" alt="Системний блок" title="Системний блок">
+        <area shape="rect" coords="190,360,630,450" href="https://uk.wikipedia.org/wiki/Клавіатура" target="_blank" alt="Клавіатура" title="Клавіатура">
+        <area shape="rect" coords="700,370,775,455" href="https://uk.wikipedia.org/wiki/Комп%27ютерна_миша" target="_blank" alt="Комп'ютерна миша" title="Комп'ютерна миша">
+      </map>
+    </div>
+
+    <div class="list">
+      <b>Що відкривається:</b><br>
+      1. Монітор<br>
+      2. Системний блок<br>
+      3. Клавіатура<br>
+      4. Комп'ютерна миша
+    </div>
+
+    <div class="author">Автор: Храпач Віталій</div>
+  </div>
+</body>
+</html>
